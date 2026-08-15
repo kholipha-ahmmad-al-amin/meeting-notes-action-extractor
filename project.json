@@ -1,0 +1,8 @@
+{
+  "category": "nlp",
+  "name": "meeting-notes-action-extractor",
+  "title": "Meeting Notes Action Extractor",
+  "description": "Extracts action items, owners, and due dates from meeting notes.",
+  "stack": "Python, regex, pandas, Gradio",
+  "kind": "python"
+}
